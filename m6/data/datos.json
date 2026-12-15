@@ -1,0 +1,156 @@
+{
+  "asignaturas": [
+    {
+      "slug": "matematicas",
+      "nombre": "Matemáticas",
+      "color": "marea",
+      "objetivoSemanalMin": 300
+    },
+    {
+      "slug": "historia",
+      "nombre": "Historia",
+      "color": "mostaza",
+      "objetivoSemanalMin": 180
+    },
+    {
+      "slug": "biologia",
+      "nombre": "Biología",
+      "color": "salvia",
+      "objetivoSemanalMin": 240
+    },
+    {
+      "slug": "ingles",
+      "nombre": "Inglés",
+      "color": "lavanda",
+      "objetivoSemanalMin": 120
+    }
+  ],
+  "sesiones": [
+    {
+      "id": "s-001",
+      "asignaturaSlug": "matematicas",
+      "inicio": "2026-11-23T16:00:00.000Z",
+      "duracionMin": 50
+    },
+    {
+      "id": "s-002",
+      "asignaturaSlug": "historia",
+      "inicio": "2026-11-24T17:30:00.000Z",
+      "duracionMin": 25
+    },
+    {
+      "id": "s-003",
+      "asignaturaSlug": "biologia",
+      "inicio": "2026-11-25T15:00:00.000Z",
+      "duracionMin": 75
+    },
+    {
+      "id": "s-004",
+      "asignaturaSlug": "matematicas",
+      "inicio": "2026-11-26T18:00:00.000Z",
+      "duracionMin": 100
+    },
+    {
+      "id": "s-005",
+      "asignaturaSlug": "ingles",
+      "inicio": "2026-11-28T10:00:00.000Z",
+      "duracionMin": 25
+    },
+    {
+      "id": "s-006",
+      "asignaturaSlug": "historia",
+      "inicio": "2026-11-30T16:30:00.000Z",
+      "duracionMin": 50
+    },
+    {
+      "id": "s-007",
+      "asignaturaSlug": "matematicas",
+      "inicio": "2026-12-01T17:00:00.000Z",
+      "duracionMin": 75
+    },
+    {
+      "id": "s-008",
+      "asignaturaSlug": "biologia",
+      "inicio": "2026-12-02T19:00:00.000Z",
+      "duracionMin": 50
+    },
+    {
+      "id": "s-009",
+      "asignaturaSlug": "ingles",
+      "inicio": "2026-12-03T16:00:00.000Z",
+      "duracionMin": 50
+    },
+    {
+      "id": "s-010",
+      "asignaturaSlug": "matematicas",
+      "inicio": "2026-12-04T23:30:00.000Z",
+      "duracionMin": 25
+    },
+    {
+      "id": "s-011",
+      "asignaturaSlug": "biologia",
+      "inicio": "2026-12-07T16:00:00.000Z",
+      "duracionMin": 100
+    },
+    {
+      "id": "s-012",
+      "asignaturaSlug": "historia",
+      "inicio": "2026-12-08T17:00:00.000Z",
+      "duracionMin": 75
+    },
+    {
+      "id": "s-013",
+      "asignaturaSlug": "matematicas",
+      "inicio": "2026-12-10T15:30:00.000Z",
+      "duracionMin": 50
+    },
+    {
+      "id": "s-014",
+      "asignaturaSlug": "ingles",
+      "inicio": "2026-12-11T16:00:00.000Z",
+      "duracionMin": 25
+    },
+    {
+      "id": "s-015",
+      "asignaturaSlug": "biologia",
+      "inicio": "2026-12-11T18:00:00.000Z",
+      "duracionMin": 50
+    },
+    {
+      "id": "s-016",
+      "asignaturaSlug": "historia",
+      "inicio": "2026-12-12T10:30:00.000Z",
+      "duracionMin": 50
+    },
+    {
+      "id": "s-017",
+      "asignaturaSlug": "matematicas",
+      "inicio": "2026-12-13T11:00:00.000Z",
+      "duracionMin": 125
+    },
+    {
+      "id": "s-018",
+      "asignaturaSlug": "biologia",
+      "inicio": "2026-12-14T16:00:00.000Z",
+      "duracionMin": 75
+    },
+    {
+      "id": "s-019",
+      "asignaturaSlug": "ingles",
+      "inicio": "2026-12-14T18:30:00.000Z",
+      "duracionMin": 25
+    },
+    {
+      "id": "s-020",
+      "asignaturaSlug": "matematicas",
+      "inicio": "2026-12-15T07:00:00.000Z",
+      "duracionMin": 50
+    },
+    {
+      "id": "s-021",
+      "asignaturaSlug": "historia",
+      "inicio": "2026-12-15T16:00:00.000Z",
+      "duracionMin": 25
+    }
+  ]
+}
